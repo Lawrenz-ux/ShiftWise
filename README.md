@@ -76,4 +76,4 @@ Developed as an academic project for Software Engineering 2.
 
 ---
 
-**ShiftWise — Smarter Scheduling, Fairer Workloads, Better Operations.**
+**ShiftWise — Predict Smarter. Schedule Fairer. Work Better.
